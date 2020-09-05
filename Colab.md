@@ -13,6 +13,6 @@
 * go to the “Runtime” dropdown menu, select “change runtime type” and select GPU in the hardware accelerator drop-down menu \
 ![](https://miro.medium.com/max/370/1*7du2-qMemro5nvxnePNuKQ.png)
 
-* click "save" and you are now ready with a Python-3 GPU kernel.
+* click "save" and you are now having a Python-3 GPU kernel.
 
 
