@@ -6,7 +6,7 @@
 ## Why do we use Google Colab when we have local jupyter lab/notebook? 
 * Because Colab offers free GPU(up to 12-24GB RAM). This is good for those who don't have Nvidia GPU in their laptops.
 
-How to create and use a Colab notebook?
+## How to create and use a Colab notebook?
 ![](https://miro.medium.com/max/410/1*SJfgGypNyhpAfNDBNA7eDg.png)
 
 
