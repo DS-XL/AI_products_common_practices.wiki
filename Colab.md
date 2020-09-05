@@ -4,7 +4,7 @@
 * A free cloud service based on Jupyter Notebooks that supports GPU/TPU, offered by Google.
 
 ## Why do we use Google Colab when we have local jupyter lab/notebook? 
-* Because Colab offers free GPU(up to 12-24GB RAM). This is good for those who don't have Nvidia GPU in their laptops.
+* Because Colab offers free GPU(up to 12-24GB RAM). This is good for those who don't have Nvidia GPU on their laptops.
 
 ## How to create and use a Colab notebook?
 * click “New” and drop the menu down to “More” and then select “Colaboratory.”
