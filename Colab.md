@@ -7,6 +7,10 @@
 * Because Colab offers free GPU(up to 12-24GB RAM). This is good for those who don't have Nvidia GPU in their laptops.
 
 ## How to create and use a Colab notebook?
+* click “New” and drop the menu down to “More” and then select “Colaboratory.”
 ![](https://miro.medium.com/max/410/1*SJfgGypNyhpAfNDBNA7eDg.png)
+
+* go to the “Runtime” dropdown menu, select “change runtime type” and select GPU in the hardware accelerator drop-down men.
+![](https://miro.medium.com/max/370/1*7du2-qMemro5nvxnePNuKQ.png)
 
 
