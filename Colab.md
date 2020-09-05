@@ -18,7 +18,7 @@
 ## Mount with your google drive to quickly store and access your work and data.
 ![](https://miro.medium.com/max/700/1*VrRLOThfoTpy_2ruTzV3yg.png)
 
-##Things to notice when using Colab
+## Things to notice when using Colab
 * How long can notebooks run in Colab?
 Notebooks run by connecting to virtual machines that have maximum lifetimes that can be as much as 12 hours. Notebooks will also disconnect from VMs when left idle for too long(maybe 1 hour, maybe 2 hours). Maximum VM lifetime and idle timeout behavior may vary over time, or based on your usage. This is necessary for Colab to be able to offer computational resources for free. Users interested in longer VM lifetimes and more lenient idle timeout behaviors that don’t vary as much over time may be interested in Colab Pro.
 * Re-install each of the dependencies every time you kill/refactory your kernel(just keep your installation code and re-run them)
