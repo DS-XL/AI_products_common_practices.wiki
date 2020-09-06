@@ -16,6 +16,9 @@
 
 * click "save" and you are now having a Python-3 GPU kernel in use.
 
+
+## Reference
+1. https://towardsdatascience.com/getting-started-with-google-colab-f2fff97f594c
 ## Mount with your google drive to quickly store and access your work and data.
 ![](https://miro.medium.com/max/700/1*VrRLOThfoTpy_2ruTzV3yg.png)
 
