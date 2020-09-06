@@ -4,7 +4,6 @@
 * A free cloud service based on Jupyter Notebooks that supports GPU/TPU, offered by Google.
 
 ## Why do we use Google Colab when we have local jupyter lab/notebook? 
-### What Colab Offers You?
 * Write and execute code in Python
 * Document your code that supports mathematical equations
 * Create/Upload/Share notebooks
@@ -13,6 +12,7 @@
 * Import external datasets e.g. from Kaggle
 * Integrate PyTorch, TensorFlow, Keras, OpenCV
 * Free Cloud service with free GPU
+
 
 ## How to create and use a Colab notebook?
 * click “New” and drop the menu down to “More” and then select “Colaboratory.”
