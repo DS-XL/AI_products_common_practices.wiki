@@ -34,3 +34,4 @@ Notebooks run by connecting to virtual machines that have maximum lifetimes that
 
 ## Reference
 1. https://towardsdatascience.com/getting-started-with-google-colab-f2fff97f594c
+2. https://www.tutorialspoint.com/google_colab/index.htm
