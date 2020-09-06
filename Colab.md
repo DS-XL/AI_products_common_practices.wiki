@@ -5,7 +5,6 @@
 
 ## Why do we use Google Colab when we have local jupyter lab/notebook? 
 ### What Colab Offers You?
-* As a programmer, you can perform the following using Google Colab.
 * Write and execute code in Python
 * Document your code that supports mathematical equations
 * Create/Upload/Share notebooks
